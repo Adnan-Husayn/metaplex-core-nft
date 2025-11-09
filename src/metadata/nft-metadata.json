@@ -1,0 +1,31 @@
+{
+  "name": "Limitless: Satoru Gojo",
+  "symbol": "DOMAIN",
+  "description": "Throughout Heaven and Earth, I alone am the honored one. A legendary cursed energy wielder with the Six Eyes and Limitless technique.",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Satoru Gojo"
+    },
+    {
+      "trait_type": "Technique",
+      "value": "Limitless"
+    },
+    {
+      "trait_type": "Domain Expansion",
+      "value": "Unlimited Void"
+    },
+    {
+      "trait_type": "Grade",
+      "value": "Special Grade"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Mythic"
+    },
+    {
+      "trait_type": "Power Level",
+      "value": "Maximum"
+    }
+  ]
+}
